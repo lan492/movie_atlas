@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>House of Blue Leaves · 青叶屋雪夜庭院</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div id="canvas-wrap" aria-label="杀死比尔青叶屋雪夜庭院三维场景"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="hud-top">
+    <div class="title-block">
+      <p class="eyebrow">KILL BILL: VOL. 1 · FILM LOCATION 3D ARCHIVE</p>
+      <h1 class="scene-title">House of Blue Leaves <span>青叶屋 · 雪夜庭院</span></h1>
+    </div>
+    <div class="top-actions">
+      <button id="btn-autotour" class="pill-btn" type="button" aria-pressed="false">自动巡航</button>
+      <button id="btn-freeorbit" class="pill-btn" type="button" aria-pressed="false">自由视角</button>
+      <button id="btn-snow" class="pill-btn" type="button" aria-pressed="true">雪落 · ON</button>
+      <button id="btn-hideui" class="pill-btn" type="button" aria-pressed="false">纯净画面</button>
+    </div>
+  </header>
+
+  <button id="btn-restoreui" class="restore-ui-btn" type="button" hidden>显示界面</button>
+
+  <aside id="shot-card" class="shot-card" aria-live="polite">
+    <div class="shot-meta">
+      <span id="shot-code" class="shot-code">SHOT 01</span>
+      <span id="shot-lens" class="shot-lens">34mm · f/5.6</span>
+    </div>
+    <h2 id="shot-title-cn" class="shot-title-cn">屋檐俯瞰 · 雪夜庭院</h2>
+    <p id="shot-title-en" class="shot-title-en">Rooftop Overview</p>
+    <p id="shot-caption" class="shot-caption"></p>
+    <div class="shot-nav">
+      <button id="btn-prev" type="button">← 上一机位</button>
+      <span id="shot-counter" class="shot-counter">1 / 8</span>
+      <button id="btn-next" type="button">下一机位 →</button>
+    </div>
+  </aside>
+
+  <nav id="camera-bar" class="camera-bar" aria-label="固定电影机位切换"></nav>
+
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <p class="loader-kicker">KILL BILL · COURTYARD SHOWDOWN</p>
+      <h2 class="loader-title">正在载入青叶屋雪夜场景</h2>
+      <div class="loader-track"><div id="loader-fill" class="loader-fill"></div></div>
+      <p id="loader-status" class="loader-status">初始化渲染管线…</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
